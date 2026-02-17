@@ -1,0 +1,517 @@
+243119THREAD ERROR ([28364], Gabriel, MC-GABRIEL)   17/02/2026 17:31:32
+Menu do configurador não disponível no startpath para importação. on FWSYSTBLSTARTUP(FWSYSTBLSTARTUP.PRW) 06/10/2025 16:18:49 line : 43
+
+[TOTVS build: 7.00.240223P-20251003]
+Called from {|| FWSYSTBLSTARTUP()}(SIGAPSW.PRG) 06/10/2025 16:18:46 line : 1907
+Called from {|| EVAL(BACTION, OSAY), ODLGSVG:END() }(FWMSGRUN.PRW) 06/10/2025 16:18:46 line : 100
+Called from ::FWSTYLEDDIALOG:ACTIVATE
+Called from FWMSGRUN(FWMSGRUN.PRW) 06/10/2025 16:18:46 line : 100
+Called from APPSWIMPORT(SIGAPSW.PRG) 06/10/2025 16:18:46 line : 1907
+Called from VALIDPSWFILE(APLIB090.PRW) 06/10/2025 16:18:46 line : 2905
+Called from MSAPP:NEW(FWAPP.PRW) 06/10/2025 16:18:49 line : 352
+Called from SIGACFG(APLIB000.PRW) 06/10/2025 16:18:46 line : 1057
+
+[TOTVS Environment: BASE_GABRIEL]
+[TOTVS Environment RPODB: TOP]
+[TOTVS Environment Trace: 0]
+[TOTVS Environment IBXLog: Nenhum]
+[TOTVS Environment KillStack: Nenhum]
+[TOTVS Environment TraceStack: Nenhum]
+[TOTVS Environment SpecialKey: PRODUCAO]
+[TOTVS Environment LocalFiles: CTREE]
+[TOTVS Environment LogProfiler: Nenhum]
+[TOTVS Environment TopMemoMega: 1]
+[TOTVS Environment RPOLanguage: Portuguese]
+[TOTVS Environment RegionalLanguage: Nenhum]
+[TOTVS Environment LocalDBExtension: .dtc]
+[TOTVS Environment ConnectionTimeOut: Nenhum]
+[TOTVS Environment General CTreeMode: Nenhum]
+[TOTVS Environment General ConsoleLog: 1]
+[TOTVS Environment General ConsoleFile: Nenhum]
+[TOTVS Environment General MaxQuerySize: Nenhum]
+[TOTVS Environment General MaxStringSize: Nenhum]
+[TOTVS Remote Lib: HTML-10.1.4 WIN]
+[TOTVS Remote Type: Microsoft Windows]
+[TOTVS Remote Build: 7.00.240223P-20250926]
+[TOTVS Remote Version: 10.1.4]
+[TOTVS Server Type: Console]
+[TOTVS Server Build: 7.00.240223P-20251003]
+[TOTVS Server Version: 24.3.1.1]
+[TOTVS Server 64 bits: Sim]
+[TOTVS Server Unix: Não]
+[TOTVS DBAccess DB: MSSQL]
+[TOTVS DBAccess API Build: 20240224-20250929]
+[TOTVS DBAccess Build: 20240224-20250929]
+[TOTVS DBAccess Type: WinNT (x64)]
+[TOTVS DBAccess Latency with SGDB: 0]
+[TOTVS Framework Version: 20251006]
+[TOTVS Framework Date: 20251006_161824]
+[TOTVS Framework Commit: 3c1e9ae58738046816fafe4c4649fec53863f73a]
+[TOTVS RPO Release: 12.1.2510]
+[TOTVS License Server Version: 3.7.0]
+[TOTVS Tipo de ambiente: Não informado]
+[TOTVS Workarea - Alias: SM0]
+[TOTVS Workarea - Índice ativo: 1]
+[TOTVS Workarea - Chave do índice ativo: M0_CODIGO+M0_CODFIL]
+[TOTVS Workarea - Recno posicionado: 1]
+[TOTVS Workarea - EOF: Não]
+[TOTVS Workarea - BOF: Não]
+
+Publicas
+  Public 1: CPAISLOC(C) :BRA
+  Public 2: LWSISPORTAL(L) :.F.
+  Public 3: OAPP(O) :O
+  Public 4: LQUERY(L) :.F.
+  Public 5: __MVCOMBOBOX(L) :.F.
+  Public 6: __LSX8(L) :.F.
+  Public 7: ASX8(A) :
+  Public 8: ACOORDENA(A) :
+  Public 9: VAR_IXB(U) :NIL
+  Public 10: __TTSBREAK(L) :.F.
+  Public 11: __TTSPUSH(A) :
+  Public 12: __CLOGSIGA(C) :NNNNNN
+  Public 13: __TTSINUSE(U) :NIL
+  Public 14: __LFKINUSE(L) :.F.
+  Public 15: __TTSCOMMIT(U) :NIL
+  Public 16: __LACENTO(L) :.F.
+  Public 17: __LANGUAGE(C) :PORTUGUESE
+  Public 18: __LPYME(L) :.F.
+  Public 19: __LPYMESX1(L) :.F.
+  Public 20: __LPYMESX2(L) :.F.
+  Public 21: __LPYMESX3(L) :.F.
+  Public 22: __LPYMESX6(L) :.F.
+  Public 23: RPTPARAM(C) :Parâmetros
+  Public 24: RPTHORA(C) :Hora...:
+  Public 25: RPTDTREF(C) :DT.Ref.:
+  Public 26: RPTEMISS(C) :Emissão:
+  Public 27: RPTPERG(C) :Pergunta
+  Public 28: RPTFOLHA(C) :Folha..:
+  Public 29: RPTEND(C) :Hora Término:
+  Public 30: __DRIVER(C) :                                                                
+  Public 31: __RELDIR(C) :        
+  Public 32: __IDIOMA(C) : 
+  Public 33: __VLDUSER(D) :00/00/00
+  Public 34: __GRPUSER(C) :      
+  Public 35: __ALTPSW(L) :.F.
+  Public 36: __NUSERACS(N) :0
+  Public 37: __AIMPRESS(A) :
+  Public 38: __LDIRACS(L) :.F.
+  Public 39: __READVAR(C) :
+  Public 40: MV_PAR01(C) :
+  Public 41: MV_PAR02(C) :
+  Public 42: MV_PAR03(C) :
+  Public 43: MV_PAR04(C) :
+  Public 44: MV_PAR05(C) :
+  Public 45: MV_PAR06(C) :
+  Public 46: MV_PAR07(C) :
+  Public 47: MV_PAR08(C) :
+  Public 48: MV_PAR09(C) :
+  Public 49: MV_PAR10(C) :
+  Public 50: MV_PAR11(C) :
+  Public 51: MV_PAR12(C) :
+  Public 52: MV_PAR13(C) :
+  Public 53: MV_PAR14(C) :
+  Public 54: MV_PAR15(C) :
+  Public 55: MV_PAR16(C) :
+  Public 56: MV_PAR17(C) :
+  Public 57: MV_PAR18(C) :
+  Public 58: MV_PAR19(C) :
+  Public 59: MV_PAR20(C) :
+  Public 60: MV_PAR21(C) :
+  Public 61: MV_PAR22(C) :
+  Public 62: MV_PAR23(C) :
+  Public 63: MV_PAR24(C) :
+  Public 64: MV_PAR25(C) :
+  Public 65: MV_PAR26(C) :
+  Public 66: MV_PAR27(C) :
+  Public 67: MV_PAR28(C) :
+  Public 68: MV_PAR29(C) :
+  Public 69: MV_PAR30(C) :
+  Public 70: MV_PAR31(C) :
+  Public 71: MV_PAR32(C) :
+  Public 72: MV_PAR33(C) :
+  Public 73: MV_PAR34(C) :
+  Public 74: MV_PAR35(C) :
+  Public 75: MV_PAR36(C) :
+  Public 76: MV_PAR37(C) :
+  Public 77: MV_PAR38(C) :
+  Public 78: MV_PAR39(C) :
+  Public 79: MV_PAR40(C) :
+  Public 80: MV_PAR41(C) :
+  Public 81: MV_PAR42(C) :
+  Public 82: MV_PAR43(C) :
+  Public 83: MV_PAR44(C) :
+  Public 84: MV_PAR45(C) :
+  Public 85: MV_PAR46(C) :
+  Public 86: MV_PAR47(C) :
+  Public 87: MV_PAR48(C) :
+  Public 88: MV_PAR49(C) :
+  Public 89: MV_PAR50(C) :
+  Public 90: MV_PAR51(C) :
+  Public 91: MV_PAR52(C) :
+  Public 92: MV_PAR53(C) :
+  Public 93: MV_PAR54(C) :
+  Public 94: MV_PAR55(C) :
+  Public 95: MV_PAR56(C) :
+  Public 96: MV_PAR57(C) :
+  Public 97: MV_PAR58(C) :
+  Public 98: MV_PAR59(C) :
+  Public 99: MV_PAR60(C) :
+  Public 100: __CSX1HLP(C) :        
+  Public 101: __LOCALDRIVER(C) :DBFCDX
+  Public 102: __CRDD(C) :TOPCONN
+  Public 103: LAS400(L) :.T.
+  Public 104: LFILAS(L) :.F.
+  Public 105: CFILAS(C) :
+  Public 106: __ASPLIST(A) :
+  Public 107: __CRDDNTTS(C) :DBFCDX
+  Public 108: AMOTBX(A) :
+  Public 109: MV_MOEDA1(N) :0
+  Public 110: MV_MOEDA2(N) :0
+  Public 111: MV_MOEDA3(N) :0
+  Public 112: MV_MOEDA4(N) :0
+  Public 113: MV_MOEDA5(N) :0
+  Public 114: MV_SIMB1(C) :
+  Public 115: MV_SIMB2(C) :
+  Public 116: MV_SIMB3(C) :
+  Public 117: MV_SIMB4(C) :
+  Public 118: MV_SIMB5(C) :
+  Public 119: MV_CRNEG(C) :
+  Public 120: MV_CPNEG(C) :
+  Public 121: MV_MULNATR(L) :.F.
+  Public 122: MV_MULNATP(L) :.F.
+  Public 123: MVPROVIS(C) :
+  Public 124: MVPAGANT(C) :
+  Public 125: MVRECANT(C) :
+  Public 126: MVNOTAFIS(C) :
+  Public 127: MVABATIM(C) :
+  Public 128: MVDUPLIC(C) :
+  Public 129: MVFATURA(C) :
+  Public 130: MVCHEQUE(C) :
+  Public 131: MVCHEQUES(C) :
+  Public 132: MVRPA(C) :
+  Public 133: MVTAXA(C) :
+  Public 134: MVTXA(C) :
+  Public 135: MVIRF(C) :
+  Public 136: MVINSS(C) :
+  Public 137: MVCOFINS(C) :
+  Public 138: MVPIS(C) :
+  Public 139: MVCS(C) :
+  Public 140: MVISS(C) :
+  Public 141: MVFUABT(C) :
+  Public 142: MVIRABT(C) :
+  Public 143: MVINABT(C) :
+  Public 144: MVISABT(C) :
+  Public 145: MVPIABT(C) :
+  Public 146: MVCFABT(C) :
+  Public 147: MVCSABT(C) :
+  Public 148: MVFEABT(C) :
+  Public 149: MVENVBCOR(C) :
+  Public 150: MVENVBCOP(C) :
+  Public 151: MVIVABT(C) :
+  Public 152: VALOR(N) :0
+  Public 153: VALOR2(N) :0
+  Public 154: VALOR3(N) :0
+  Public 155: VALOR4(N) :0
+  Public 156: VALOR5(N) :0
+  Public 157: CUSTO(C) :
+  Public 158: DEBITO(C) :
+  Public 159: CREDITO(C) :
+  Public 160: VARIACAO(N) :0
+  Public 161: __NQUANTAS(U) :NIL
+  Public 162: LGSPINUSE(L) :.F.
+  Public 163: LFISCAL(L) :.F.
+  Public 164: LGAVETA(L) :.F.
+  Public 165: LUSACMC7(L) :.F.
+  Public 166: LUSATEF(L) :.F.
+  Public 167: LTEFOK(L) :.F.
+  Public 168: CTIPTEF(U) :NIL
+  Public 169: NHDLECF(N) :-1
+  Public 170: NHDLCH(N) :-1
+  Public 171: NHDLPINPAD(N) :-1
+  Public 172: NHDLCMC7(N) :-1
+  Public 173: NHDLGAVETA(N) :-1
+  Public 174: NHDLCUPOM(N) :-1
+  Public 175: NHDLLEITOR(N) :-1
+  Public 176: NHDLDISPLAY(N) :-1
+  Public 177: LINICIALIZOU(L) :.F.
+  Public 178: CESTACAO(C) :001
+  Public 179: LIMPCUP(U) :NIL
+  Public 180: LUSACH(U) :NIL
+  Public 181: LUSALEITOR(U) :NIL
+  Public 182: LUSADISPLAY(U) :NIL
+  Public 183: LLAYAWAY(L) :.F.
+  Public 184: NTDATA(N) :8
+  Public 185: CCANCEL(C) :Cancelado pelo Operador !!
+  Public 186: CCANCELA(C) :Cancelado pelo Operador !!
+  Public 187: NVALOROR(N) :0
+  Public 188: NVALORDP(N) :0
+  Public 189: NVALORCO(N) :0
+  Public 190: NVALORCD(N) :0
+  Public 191: NVALBXOR(N) :0
+  Public 192: NVALBXDP(N) :0
+  Public 193: NVALBXCO(N) :0
+  Public 194: NVALBXCD(N) :0
+  Public 195: CUSTBEMCTB(C) :
+  Public 196: CCCORRCTB(C) :
+  Public 197: CCDESPCTB(C) :
+  Public 198: CCCDESCTB(C) :
+  Public 199: CCCDEPCTB(C) :
+  Public 200: SUBCCONCTB(C) :
+  Public 201: SUBCCORCTB(C) :
+  Public 202: SUBCDESCTB(C) :
+  Public 203: SUBCDEPCTB(C) :
+  Public 204: SUBCCDECTB(C) :
+  Public 205: CLVLCONCTB(C) :
+  Public 206: CLVLCORCTB(C) :
+  Public 207: CLVLDESCTB(C) :
+  Public 208: CLVLDEPCTB(C) :
+  Public 209: CLVLCDECTB(C) :
+  Public 210: CTABEM(U) :NIL
+  Public 211: DESPDEPR(U) :NIL
+  Public 212: DEPREACUM(U) :NIL
+  Public 213: CORREDEPR(U) :NIL
+  Public 214: CORREBEM(U) :NIL
+  Public 215: MV_MODFOL(C) :
+
+STACK SIGACFG(APLIB000.PRW) 06/10/2025 16:18:46
+
+  Param 1: PAR01(U) : NIL
+  Local 1: PAR01(U) :NIL
+
+STACK MSAPP:NEW(FWAPP.PRW) 06/10/2025 16:18:49
+
+  Param 1: CMODULE(C) : SIGACFG
+  Param 2: LISBLIND(L) : .F.
+  Param 3: LISOFFICE(L) : .F.
+  Param 4: NACCMODE(N) : 0
+  Local 1: CMODULE(C) :SIGACFG
+  Local 2: LISBLIND(L) :.F.
+  Local 3: LISOFFICE(L) :.F.
+  Local 4: NACCMODE(N) :0
+  Local 5: SELF(O) :O
+  Local 6: ACHECK(A) :
+  Local 7: AMODLOCK(U) :NIL
+  Local 8: CENVTYPE(U) :NIL
+
+STACK VALIDPSWFILE(APLIB090.PRW) 06/10/2025 16:18:46
+
+  Local 1: CPSWFILE(C) :***********
+  Local 2: CBYTE(U) :NIL
+
+STACK APPSWIMPORT(SIGAPSW.PRG) 06/10/2025 16:18:46
+
+
+STACK FWMSGRUN(FWMSGRUN.PRW) 06/10/2025 16:18:46
+
+  Param 1: OCOMPONENT(U) : NIL
+  Param 2: BACTION(B) : {|| FWSYSTBLSTARTUP()}
+  Param 3: CHEADER(C) : Inicialização do sistema
+  Param 4: CTEXT(C) : Aguarde, inicializando o sistema.
+  Local 1: OCOMPONENT(U) :NIL
+  Local 2: BACTION(B) :{|| FWSYSTBLSTARTUP()}
+  Local 3: CHEADER(C) :Inicialização do sistema
+  Local 4: CTEXT(C) :Aguarde, inicializando o sistema.
+  Local 5: ODLGSVG(O) :O
+  Local 6: OSVG(O) :O
+  Local 7: OSAY(O) :O
+  Local 8: ABOUNDS(U) :NIL
+  Local 9: ADJUSTWITHOUTTEXT(L) :.F.
+  Local 10: ISCONTAINERED(L) :.F.
+  Local 11: NBOUNDSVG(N) :19
+  Local 12: NWNDWIDTH(N) :400
+  Local 13: NWNDHEIGHT(N) :98
+  Local 14: OFONT(O) :O
+
+STACK ::FWSTYLEDDIALOG:ACTIVATE
+
+  Local 1: SELF(O) :O
+
+STACK {|| EVAL(BACTION, OSAY), ODLGSVG:END() }(FWMSGRUN.PRW) 06/10/2025 16:18:46
+
+
+STACK {|| FWSYSTBLSTARTUP()}(SIGAPSW.PRG) 06/10/2025 16:18:46
+
+
+STACK FWSYSTBLSTARTUP(FWSYSTBLSTARTUP.PRW) 06/10/2025 16:18:49
+
+  Param 1: LFINAL(U) : NIL
+  Private 1: NMODULO(U) :NIL
+  Private 2: __CUSERID(C) :000000
+  Local 1: LFINAL(U) :NIL
+  Local 2: AMENUINTEGRITY(A) :
+  Local 3: OVLDMIGENV(O) :O
+  Local 4: ARET(U) :NIL
+  Local 5: CPAIS(U) :NIL
+
+STACK {|E| MPLSRBALL( .F. ), EVAL(__BERRORBLOCK, E) }(MPLSNUMGENERIC.PRW) 06/10/2025 16:18:51
+
+  Param 1: E(O) : O
+  Local CodeBlock 1: E(O) :O
+
+STACK { | E | ERRORDIALOG( E ) }(APLIB240.PRW) 06/10/2025 16:18:46
+
+  Param 1: E(O) : O
+  Local CodeBlock 1: E(O) :O
+
+STACK ERRORDIALOG(APLIB240.PRW) 06/10/2025 16:18:46
+
+  Param 1: E(O) : O
+  Local 1: E(O) :O
+  Local 2: LINSIGA(L) :.T.
+  Local 3: CMSG(U) :NIL
+  Local 4: NI(U) :NIL
+  Local 5: CX(U) :NIL
+  Local 6: LSKIPERROR(L) :.F.
+  Local 7: URETURN(U) :NIL
+
+STACK ERRORDLG(APLIB240.PRW) 06/10/2025 16:18:46
+
+  Param 1: OERR(O) : O
+  Param 2: CMSG(U) : NIL
+  Local 1: OERR(O) :O
+  Local 2: CMSG(U) :NIL
+  Local 3: ODLG(U) :NIL
+  Local 4: OFONT(U) :NIL
+  Local 5: OBMP(U) :NIL
+  Local 6: OPANEL(U) :NIL
+  Local 7: OPANELBMP(U) :NIL
+  Local 8: ODETAIL(U) :NIL
+  Local 9: OSEND(U) :NIL
+  Local 10: OCLOSE(U) :NIL
+  Local 11: OSAVE(U) :NIL
+  Local 12: OERROR(U) :NIL
+
+Files
+  SYS_BCAST_KEYSTAGE; Rdd:TOPCONN; Alias:MP_BCASTKEYSTAGE; Filter :; Recno:5012; Total Recs:12; Order:1
+     Index (0) :**SYS_BCAST_KEYSTAGE1  ST_ID+KEY_NAME
+    Field 1: ST_ID(C) :      
+    Field 2: KEY_NAME(C) :                    
+    Field 3: KEY_CONT(C) :                              
+    Field 4: KEY_TYPE(C) : 
+  SYS_BCAST_STAGE; Rdd:TOPCONN; Alias:MP_BCASTSTAGE; Filter :; Recno:4; Total Recs:4; Order:1
+     Index (0) :**SYS_BCAST_STAGE1  ST_ID
+     Index (1) :SYS_BCAST_STAGE2  ST_DESC
+    Field 1: ST_ID(C) :999999
+    Field 2: ST_DESC(C) :Não Classificado                                                                                    
+    Field 3: ST_OBS(C) :
+  SYS_ADDRESS; Rdd:TOPCONN; Alias:MP_ADDRESS; Filter :; Recno:5000; Total Recs:0; Order:1
+     Index (0) :**SYS_ADDRESS1  ADD_COD
+     Index (1) :SYS_ADDRESS2  ADD_IP+STR(ADD_PORT, 5, 0)+ADD_NAME+ADD_CATEGO
+    Field 1: ADD_COD(C) :      
+    Field 2: ADD_IP(C) :               
+    Field 3: ADD_PORT(N) :0
+    Field 4: ADD_NAME(C) :                              
+    Field 5: ADD_CATEGO(C) :          
+  SYS_BCAST_ENVR; Rdd:TOPCONN; Alias:MP_BCASTENVR; Filter :; Recno:5000; Total Recs:0; Order:1
+     Index (0) :**SYS_BCAST_ENVR1  EN_ENVR
+     Index (1) :SYS_BCAST_ENVR2  EN_STAGE
+    Field 1: EN_ENVR(C) :                                                                                                                                                                                                                                                               
+    Field 2: EN_STAGE(C) :      
+  **SYS_COMPANY; Rdd:TOPCONN; Alias:SM0; Filter :; Recno:1; Total Recs:1; Order:1
+     Index (0) :**SYS_COMPANY1  M0_CODIGO+M0_CODFIL
+     Index (1) :SYS_COMPANY2  M0_NOME+M0_FILIAL
+    Field 1: M0_CODIGO(C) :99
+    Field 2: M0_CODFIL(C) :01          
+    Field 3: M0_FILIAL(C) :MATRIZ                                   
+    Field 4: M0_NOME(C) :TESTE                                   
+    Field 5: M0_NOMECOM(C) :                                                            
+    Field 6: M0_FULNAME(C) :                                                                                                                                                                                                                                                              
+    Field 7: M0_TEL(C) :              
+    Field 8: M0_FAX(C) :              
+    Field 9: M0_EQUIP(C) : 
+    Field 10: M0_TPINSC(N) :0
+    Field 11: M0_CGC(C) :              
+    Field 12: M0_CEI(C) :              
+    Field 13: M0_INSC(C) :              
+    Field 14: M0_INSCM(C) :                         
+    Field 15: M0_ENDENT(C) :                                                            
+    Field 16: M0_COMPENT(C) :                         
+    Field 17: M0_BAIRENT(C) :                                   
+    Field 18: M0_CIDENT(C) :                                                            
+    Field 19: M0_ESTENT(C) :  
+    Field 20: M0_CEPENT(C) :        
+    Field 21: M0_CODMUN(C) :       
+    Field 22: M0_ENDCOB(C) :                                                            
+    Field 23: M0_COMPCOB(C) :                         
+    Field 24: M0_BAIRCOB(C) :                                   
+    Field 25: M0_CIDCOB(C) :                                                            
+    Field 26: M0_ESTCOB(C) :  
+    Field 27: M0_CEPCOB(C) :        
+    Field 28: M0_PRODRUR(C) : 
+    Field 29: M0_FPAS(C) :    
+    Field 30: M0_NATJUR(C) :    
+    Field 31: M0_DTBASE(C) :  
+    Field 32: M0_CNAE(C) :       
+    Field 33: M0_ACTRAB(C) :        
+    Field 34: M0_NUMPROP(N) :0
+    Field 35: M0_MODEND(C) : 
+    Field 36: M0_MODINSC(C) : 
+    Field 37: M0_CAUSA(C) : 
+    Field 38: M0_INSCANT(C) :              
+    Field 39: M0_TPESTAB(C) :  
+    Field 40: M0_TEL_IMP(C) :                      
+    Field 41: M0_FAX_IMP(C) :                      
+    Field 42: M0_IMP_CON(C) : 
+    Field 43: M0_TEL_PO(C) :                      
+    Field 44: M0_FAX_PO(C) :                      
+    Field 45: M0_CODZOSE(C) :            
+    Field 46: M0_DESZOSE(C) :                              
+    Field 47: M0_COD_ATV(C) :     
+    Field 48: M0_INS_SUF(C) :            
+    Field 49: M0_NIRE(C) :                         
+    Field 50: M0_DTRE(D) :00/00/00
+    Field 51: M0_DSCCNA(C) :                                                            
+    Field 52: M0_ASSPAT1(C) :   
+    Field 53: M0_ASSPAT2(C) :   
+    Field 54: M0_ASSPAT3(C) :   
+    Field 55: M0_RNTRC(C) :        
+    Field 56: M0_DTRNTRC(D) :00/00/00
+    Field 57: M0_SEQUENC(C) :          
+    Field 58: M0_DOCSEQ(N) :1
+    Field 59: M0_EMERGEN(C) :        
+    Field 60: M0_LIBMOD(C) :                                                                                                 
+    Field 61: M0_DTAUTOR(D) :00/00/00
+    Field 62: M0_EMPB2B(C) :                              
+    Field 63: M0_CAIXA(C) :     
+    Field 64: M0_LICENSA(C) :0002000000020002000200020002000200000002000200020002000200020002
+    Field 65: M0_CORPKEY(C) :                
+    Field 66: M0_CHKSUM(N) :0
+    Field 67: M0_DTVLD(D) :00/00/00
+    Field 68: M0_PSW(C) :        
+    Field 69: M0_CTPSW(C) :        
+    Field 70: M0_INTCTRL(C) :                  
+    Field 71: M0_PSWSTRT(C) :                               
+    Field 72: M0_CNES(C) :       
+    Field 73: M0_SIZEFIL(N) :2
+    Field 74: M0_LEIAUTE(C) :FF          
+    Field 75: M0_PICTURE(C) :LNLNLU;U;L                                                                                                                                                                                                                                                     
+    Field 76: M0_STATUS(C) : 
+  SYS_COMPANY_CFG; Rdd:TOPCONN; Alias:XX8; Filter :; Recno:5002; Total Recs:2; Order:4
+     Index (0) :SYS_COMPANY_CFG1  XX8_CODIGO+XX8_TIPO
+     Index (1) :SYS_COMPANY_CFG2  XX8_GRPEMP+XX8_CODIGO+XX8_TIPO
+     Index (2) :SYS_COMPANY_CFG3  XX8_GRPEMP+XX8_EMPR+XX8_CODIGO+XX8_TIPO
+     Index (3) :**SYS_COMPANY_CFG4  XX8_GRPEMP+XX8_EMPR+XX8_UNID+XX8_CODIGO+XX8_TIPO
+    Field 1: XX8_TIPO(C) : 
+    Field 2: XX8_GRPEMP(C) :            
+    Field 3: XX8_EMPR(C) :            
+    Field 4: XX8_UNID(C) :            
+    Field 5: XX8_CODIGO(C) :            
+    Field 6: XX8_DESCRI(C) :                                        
+    Field 7: XX8_SIZE(N) :0
+    Field 8: XX8_LEIAUT(C) :            
+  SYS_COMPANY_CFGIT; Rdd:TOPCONN; Alias:XX9; Filter :; Recno:5002; Total Recs:2; Order:1
+     Index (0) :**SYS_COMPANY_CFGIT1  XX9_CODIGO+XX9_SEQ+XX9_SIGLA+XX9_ORDEM
+     Index (1) :SYS_COMPANY_CFGIT2  XX9_CODIGO+XX9_SIGLA+XX9_ORDEM
+    Field 1: XX9_CODIGO(C) :  
+    Field 2: XX9_SEQ(C) :  
+    Field 3: XX9_SIGLA(C) : 
+    Field 4: XX9_ORDEM(C) :  
+    Field 5: XX9_PICT(C) :                                                                                                                        
+  SYSTEM_INFO; Rdd:TOPCONN; Alias:MP_INFO; Filter :; Recno:1; Total Recs:1; Order:1
+     Index (0) :**SYSTEM_INFO1  MPI_SYNAME+MPI_KEY
+    Field 1: MPI_SYNAME(C) :                    
+    Field 2: MPI_KEY(C) :FIRST_RPO_RELEASE   
+    Field 3: MPI_VALUE(C) :876990605B0095FC6B            
+    Field 4: MPI_DATE(C) :20260217173132
+  
