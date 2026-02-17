@@ -1,30 +1,183 @@
-Não foram encontradas as seguintes tabelas no Banco de Dados:
-SYS_GRP_ACCESS
-SYS_GRP_ACCRESTRIC
-SYS_GRP_ACESSIB
-SYS_GRP_FILIAL
-SYS_GRP_GROUP
-SYS_GRP_MODULE
-SYS_GRP_PRINTER
-SYS_GRP_WORK_PAPER
-SYS_RULES
-SYS_RULES_BUTTONS
-SYS_RULES_FEATURES
-SYS_RULES_GRP_GLO
-SYS_RULES_GRP_RULES
-SYS_RULES_TRANSACT
-SYS_RULES_USR_GLO
-SYS_RULES_USR_RULES
-SYS_USR_ACCESS
-SYS_USR_ACCRESTRIC
-SYS_USR_ACESSIB
-SYS_USR_FILIAL
-SYS_USR_GROUPS
-SYS_USR_LOGCFG
-SYS_USR_MODULE
-SYS_USR_PAPER
-SYS_USR_PRINTER
-SYS_USR_SSIGNON
-SYS_USR_SUPER
-SYS_USR_VINCFUNC
-SYS_USR_OAUTHSem essas tabelas não é possível acessar o Protheus, favor entrar em contato com o Administrador do sistema.
+
+[INFO ][SERVER] TOTVS Application Server Initializing...
+
+[INFO ][SERVER] [Thread 27096] [SMARTHEAP] Registering Tasks...
+
+[INFO ][SERVER] [Thread 27096] [SMARTHEAP] Version 11.6.1.17 with SH_MADV_DONTNEED
+[E:\build-dir\TP11-OF2431X-W6\interfacetst\interfacetst.cpp:3281][thr:27096][val: 0] (Log Client not configured)
+
+***  TOTVS S/A  ***
+***  www.totvs.com.br  ***
+* TOTVS - Build 7.00.240223P - Oct  3 2025 - 18:05:02
+* Build: 64 bits
+* DEBUG SYMBOLS
+* SVN Revision: 46019
+* Build Version: 24.3.1.1
+* Vader Revision: 3792
+
+
+Using ini file 'appserver.ini'
+
+[INFO ][SERVER] *** USING INTERNAL CRASHHANDLER | MINIDUMPMODE = MINIMAL ***
+
+[INFO ][SERVER] BTMonitor start time: 0.000000 sec
+
+[WARN ][SERVER] [Thread 27096] Monitored Calls - No records found.
+
+[INFO ][SERVER] Loading translation file (D:\Protheus\Protheus\bin\appserver\\appserver_en_en).
+
+
+'TOTVS | Appserver 12' console mode.
+Press Ctrl+Break to terminate.
+*** RELEASE VERSION WITH SYMBOLS INFORMATION
+*** SERVER BUILD WITH CORE DUMP CRASH HANDLER | MINIDUMPMODE=1 (MINIMAL)
+*** SERVER BUILD WITH CLASS INSTANCE RUNNING CHECK
+*** SERVER BUILD WITH ENHANCED CODEBLOCK MANAGER
+*** SERVER BUILD WITH ENHANCED LOCALENV MANAGER
+*** SERVER BUILD WITH LOCKSERVER CLIENT SINGLE CONNECTION
+*** SERVER BUILD WITH DUAL-STACK SOCKETS FOR IPV6 IMPLEMENTATION
+*** DEFAULT SOCKET BIND IS IPV4
+*** SERVER BUILD WITH TRACK UNRELEASED LOCKS IMPLEMENTATION
+*** SERVER BUILT WITH STRING_STRICT_SIZE OPTIMIZATION ***
+
+
+---------------- OS System Info -----------------------------------------------
+OS Version .........: Windows 11 [Version 10.0.26100]
+OS Platform ........: Windows NT Based (x64)
+OS Version Info ....:
+OS Power Scheme ....: Equilibrado
+-------------------------------------------------------------------------------
+
+
+---------------- OS Memory Info -----------------------------------------------
+Physical memory .    16284.31 MB.   Used    12401.19 MB.   Free     3883.12 MB.
+Paging file .....    22172.31 MB.   Used    17897.81 MB.   Free     4274.50 MB.
+-------------------------------------------------------------------------------
+
+
+[INFO ][SERVER] [Thread 27096] APP Virtual Address Allocation Limit .... 134217727.88 MB.
+
+[INFO ][SERVER] [Thread 8212] Crash Monitor BEGIN
+
+[INFO ][SERVER] [Thread 27096] Memory Monitor Virtual Address LIMIT .... 134217727.88  MB.
+
+[INFO ][SSL] SSL global initialization
+
+[INFO ][SSL] OpenSSL 3.0.13 30 Jan 2024
+
+[WARN ][SERVER] [POWERSCHEMES] [Thread 20368] [17/02/2026 17:43:15]
+The current power scheme is 'Balanced' - 'High Performance' is recommended.
+
+[INFO ][SERVER] [WEBMONITOR] - Starting Appserver WebMonitor
+
+[INFO ][SERVER] [Thread 27096] HTTP server WEBMONITOR, port: 53202, started on ID: 1
+
+[INFO ][SERVER] [Thread 27096] HTTP Server - WEBMONITOR, started on port:  53202.
+
+[INFO ][SERVER] Server not found, ID: '/webmonitor'
+
+[INFO ][SERVER] [WEBMONITOR] - Started Appserver WebMonitor on port 53202 on URI /webmonitor
+
+[INFO ][SERVER] [APPMON] - Starting Application Monitor
+[APPMON] The environment has not been defined for this application.
+[APPMON] starting on port 32033
+
+[INFO ][SERVER] [Thread 27096] HTTP server APP_MONITOR_SERVER, port: 32033, started on ID: 2
+
+[INFO ][SERVER] [Thread 27096] HTTP Server - APP_MONITOR_SERVER, started on port:  32033.
+[APPMON] Started on port: 32033 on /api
+
+[INFO ][SERVER] Server not found, ID: '/api'
+
+[INFO ][SERVER] [APPMON] - Started Application Monitor on port 32033 on URI /api
+
+[INFO ][SERVER] Application PID  ......... [3760]
+
+[INFO ][SERVER] Application Main Thread .. [27096]
+
+[INFO ][SERVER] [MPPORT] TCP port for smartclient: port 53203
+
+[INFO ][SERVER] [MPPORT] Multi Protocol Port using: port 2420
+
+[WARN ][SERVER] [MPPORT] Multi Protocol Port not using SSL
+
+[WARN ][SERVER] [MPPORT] Application Server may be in risk, this configuration is not recommended.
+
+[WARN ][SERVER] [Thread 27096] OPEN EMPTY RPO - Environment BASE_GABRIEL - File D:\Protheus\protheus\apo\custom.rpo
+
+*** Loading dbapi.dll
+
+[INFO ][SERVER] [DBAPI] Using DBAPI Memory Control Functions.
+*** dbapi.dll Build 20240224-20250929 RELEASE (API Version: 24.1.1.0)
+
+[INFO ][SERVER] Not loading annotation from empty env/rpo: BASE_GABRIEL/D:\Protheus\protheus\apo\custom.rpo
+
+[INFO ][SERVER] [Thread 27096] HTTP server SD, port: 53212, started on ID: 3
+
+[INFO ][SERVER] [Thread 27096] HTTP Server - SD, started on port:  53212.
+
+[INFO ][SERVER] [MPPORT] Starting Multi Protocol Port Server
+[VDRPORT] *
+[VDRPORT] *
+[VDRPORT] 260217_174321 0F74 SGB0691 N balance table with 5 servers
+
+[INFO ][SERVER] [MPPORT] [Thread 27096] Application Server started on internal port
+
+[WARN ][SERVER]
+*******************************************
+*** APPSERVER WAS NOT SHUTDOWN PROPERLY ***
+*******************************************
+
+
+Starting Job [BC9677651651274EBCF96CF178175083APP_MONITOR_THREADPOOL]
+
+Starting Job [D03AF1043FE5B045A399C9FB129FC3F5WEBMONITOR_THREADPOOL]
+
+Starting Job [LSPULSE]
+[WEBAPP] [Thread 27096] [INFO] Creating Temporary directories...
+[WEBAPP] [Thread 27096] [INFO] Skipped mapping /webapp. Reason: Legacy MPP mapping.
+[WEBAPP] [Thread 27096] [INFO] Server not protected, using non encrypted data
+[WEBAPP] [Thread 27096]
+[WEBAPP] [Thread 27096] ***  TOTVS S. A.  ***
+[WEBAPP] [Thread 27096] *** www.totvs.com ***
+[WEBAPP] [Thread 27096]
+[WEBAPP] [Thread 27096] TOTVS WebApp
+[WEBAPP] [Thread 27096] Build 7.00.240223P
+[WEBAPP] [Thread 27096] Version 10.1.4
+[WEBAPP] [Thread 27096] Press Ctrl+C to terminate.
+[WEBAPP] [Thread 27096]
+[WEBAPP] [Thread 27096]
+[WEBAPP] [Thread 27096] *** RELEASE VERSION ***
+[WEBAPP] [Thread 27096]
+[WEBAPP] [Thread 27096] [INFO] Root Path is "D:\Protheus\Protheus\bin\appserver\webapp\".
+[WEBAPP] [Thread 27096] [INFO] WebApp HTTP Server started on port 4321.
+[WEBAPP] [Thread 27096] [INFO] Using WebSocket communication protocol.
+
+[INFO ][SERVER] [Thread 27096] WebApp started on http port  4321.
+
+----------- Services Start Time  ----------
+         JOB MANAGER    0.000 s
+          WebMonitor    0.094 s
+         APP Monitor    0.380 s
+     app_environment    5.189 s This time is included in the TCP Service time.
+                 TCP    5.301 s
+         LOCK SERVER    0.000 s
+              WEBAPP    0.367 s
+  HTTPSERVER - VADER    0.000 s
+
+--- Application Server Start Time: 6.142 s
+
+[17/02/2026 17:43:21] Totvs Application Server is running
+[WEBAPP] parseContextMessageExecuteSendBinary - Received duplicate message. Ignoring... (0000019c6d5841c0)
+[WEBAPP]
+
+[INFO ][SERVER] [17/02/2026 17:43:52] Starting Program SIGACFG Thread 10292 (Gabriel,MC-GABRIEL)
+(d:\protheus\protheus\apo\tttm120.rpo, D:\Protheus\Protheus\bin\appserver\tlpp.rpo, D:\Protheus\protheus\apo\custom.rpo)
+
+[INFO ][SERVER] [Thread 10292] [17/02/2026 17:44:31] Thread finished (Gabriel, MC-GABRIEL)
+[WEBAPP]
+
+[INFO ][SERVER] [17/02/2026 17:44:36] Starting Program SIGAMDI Thread 11896 (Gabriel,MC-GABRIEL)
+(d:\protheus\protheus\apo\tttm120.rpo, D:\Protheus\Protheus\bin\appserver\tlpp.rpo, D:\Protheus\protheus\apo\custom.rpo)
+
+
